@@ -1,0 +1,14 @@
+{
+  "products": [
+    {"id": 1, "name": "Ноутбук", "price": 64990, "available": true,
+     "supplier": {"company": "TechOpt", "city": "Санкт-Петербург"},
+     "colors": ["серый", "чёрный"]},
+    {"id": 2, "name": "Смартфон", "price": 29990, "available": false,
+     "supplier": {"company": "MobiPlus", "city": "Москва"},
+     "colors": ["синий", "белый", "чёрный"]},
+    {"id": 3, "name": "Наушники", "price": 3990, "available": true,
+     "supplier": {"company": "SoundLine", "city": "Екатеринбург"},
+     "colors": ["белый"]}
+  ],
+  "total": 3
+}

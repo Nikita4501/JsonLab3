@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JsonLab3</string>
+    <string name="filter_hint">Цена от</string>
+    <string name="btn_filter">Фильтр</string>
+    <string name="btn_show_all">Все</string>
+    <string name="btn_sort">Отсортировать по алфавиту</string>
+    <string name="btn_add">Добавить</string>
+    <string name="hint_name">Название</string>
+    <string name="hint_price">Цена</string>
+    <string name="hint_company">Поставщик</string>
+    <string name="hint_city">Город</string>
+    <string name="hint_colors">Цвета (через запятую)</string>
+    <string name="empty_input">Заполните название и цену</string>
+    <string name="bad_number">Введите корректное число</string>
+    <string name="bad_json">Некорректный JSON: %1$s</string>
+    <string name="shown_count">Показано записей: %1$d</string>
+    <string name="no_supplier">без поставщика</string>
+</resources>
